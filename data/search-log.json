@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-31",
+    "searched": 4,
+    "candidates": 25,
+    "verified": 0,
+    "errors": [
+      "https://euraxess.ec.europa.eu/jobs/search?keywords=offshore%20wind: HTTPError",
+      "https://academicpositions.com/find-jobs?search=offshore%20wind: HTTPError"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "searched": 4,
     "candidates": 25,
@@ -857,15 +867,6 @@
     "date": "2026-10-02",
     "searched": 4,
     "candidates": 74,
-    "verified": 0,
-    "errors": [
-      "https://academicpositions.com/find-jobs?search=offshore%20wind: HTTPError"
-    ]
-  },
-  {
-    "date": "2026-10-01",
-    "searched": 4,
-    "candidates": 78,
     "verified": 0,
     "errors": [
       "https://academicpositions.com/find-jobs?search=offshore%20wind: HTTPError"
